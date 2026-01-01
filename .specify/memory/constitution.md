@@ -1,55 +1,54 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!-- SYNC IMPACT REPORT
+Version change: N/A → 1.0.0
+Modified principles: N/A (new constitution)
+Added sections: Purpose, Development Approach, Rules, Phase I Scope, Out of Scope
+Removed sections: N/A
+Templates requiring updates: N/A
+Follow-up TODOs: None
+-->
+
+# Todo Evolution Constitution
+
+## Purpose
+
+The goal is to simulate the real-world evolution of software by building a Todo application using AI-driven, spec-based development.
+
+## Development Approach
+
+The project follows the Agentic Dev Stack workflow: Write specification → Generate plan → Break into tasks → Implement via Claude Code.
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. No Manual Code Writing
+No manual code writing is allowed. All code must be generated using Claude Code. This ensures consistency and adherence to spec-driven development practices.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. Spec-Driven Development
+Spec-driven development is mandatory. All features and functionality must be defined in specifications before implementation begins. This ensures clear requirements and testable outcomes.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. Clean Code Principles
+Clean code principles must be followed at all times. Code must be readable, maintainable, and well-documented with appropriate comments and naming conventions.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. Python 3.13+ Compliance
+Python version must be 3.13 or higher. All code must be compatible with this minimum version requirement and leverage modern Python features appropriately.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+## Phase I Scope
 
-### [PRINCIPLE_6_NAME]
+Console-based Todo application with in-memory task storage, basic CRUD operations, and ability to mark tasks as complete or incomplete.
 
+## Out of Scope
 
-[PRINCIPLE__DESCRIPTION]
+Databases or persistent storage, web or GUI interfaces, authentication or user accounts, and any feature not explicitly defined in Phase I.
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+## Additional Constraints
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+Technology stack: Python 3.13+, console-based interface, in-memory data structures only. No external dependencies beyond standard library unless specifically approved.
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
+## Development Workflow
 
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+All development must follow the Agentic Dev Stack: specifications first, then planning, then task breakdown, then implementation. Code reviews must verify compliance with all constitution principles.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+This constitution supersedes all other development practices. Amendments require explicit documentation and approval. All pull requests and reviews must verify compliance with these principles.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2026-01-02 | **Last Amended**: 2026-01-02

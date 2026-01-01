@@ -1,0 +1,2 @@
+# Python 3.13+ is required for this application
+# This file is for documentation purposes as no external dependencies are required
